@@ -1,0 +1,15 @@
+# Optional. MongoDB's Atlas Local development image includes the search service.
+services:
+  atlas-local:
+    image: mongodb/mongodb-atlas-local:7.0.26-20251230T110322Z@sha256:0233a367dec85b0521c2fdc9e1d58bff5afe26f4f5e2c673a8628531293c6e96
+    hostname: atlas-local
+    ports:
+      - "127.0.0.1:27017:27017"
+    volumes:
+      - pilot_db:/data/db
+      - pilot_config:/data/configdb
+      - pilot_search:/data/mongot
+volumes:
+  pilot_db:
+  pilot_config:
+  pilot_search:

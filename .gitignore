@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.local
+.env.*.local
+node_modules/
+.next/
+*.tsbuildinfo
+test-results/
+.playwright/
+artifacts/
+.DS_Store
+.ruff_cache/
+data/developers.priya-three-hours.json

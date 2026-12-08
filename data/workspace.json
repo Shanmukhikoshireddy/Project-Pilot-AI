@@ -1,0 +1,36 @@
+{
+  "start": "2026-12-07",
+  "end": "2026-12-11",
+  "samples": [
+    {
+      "key": "reporting",
+      "label": "Reporting discrepancy",
+      "domain": "Analytics",
+      "title": "Investigate inconsistent monthly totals",
+      "description": "The monthly dashboard shows a different sales total from the exported report for the same period. Investigate the discrepancy before the QA handoff.",
+      "acceptance_criteria": "Identify where the figures diverge and verify that the dashboard and export totals agree for the same month.",
+      "deadline": "2026-12-11",
+      "effort_hours": 6
+    },
+    {
+      "key": "accessibility",
+      "label": "Keyboard-friendly checkout",
+      "domain": "Product experience",
+      "title": "Make checkout usable with a keyboard",
+      "description": "Customers using a keyboard lose their place when the checkout form opens a delivery options panel. Restore a predictable focus order.",
+      "acceptance_criteria": "A customer can reach all form controls using Tab, dismiss the panel with Escape and return to the original control.",
+      "deadline": "2026-12-10",
+      "effort_hours": 5
+    },
+    {
+      "key": "release",
+      "label": "Safer deployment rollback",
+      "domain": "Platform",
+      "title": "Automate rollback after a failed deployment",
+      "description": "Add a health check to the deployment pipeline so a failing release can return to the previous stable build.",
+      "acceptance_criteria": "A failed health check triggers rollback in staging and records which build was restored.",
+      "deadline": "2026-12-11",
+      "effort_hours": 8
+    }
+  ]
+}

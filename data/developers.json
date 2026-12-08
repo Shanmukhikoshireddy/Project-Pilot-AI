@@ -1,0 +1,654 @@
+{
+  "developers": [
+    {
+      "id": "dev-priya",
+      "name": "Priya Nair",
+      "role": "Analytics engineer",
+      "team": "Insights",
+      "skills": [
+        "Reporting",
+        "Data validation",
+        "SQL"
+      ],
+      "learning_goals": [
+        "Data engineering"
+      ],
+      "experience": [
+        {
+          "source_id": "FIN-104",
+          "text": "Reconciled reporting discrepancies between monthly sales dashboards and exported ledgers. Traced mismatched totals to source records and verified both outputs for identical date ranges."
+        },
+        {
+          "source_id": "FIN-126",
+          "text": "Compared month-end statement aggregates with the downloadable finance summaries and isolated where the reported amounts diverged."
+        }
+      ],
+      "capacity": [
+        {
+          "date": "2026-12-07",
+          "net_hours": 2
+        },
+        {
+          "date": "2026-12-08",
+          "net_hours": 2
+        },
+        {
+          "date": "2026-12-09",
+          "net_hours": 1
+        },
+        {
+          "date": "2026-12-10",
+          "net_hours": 2
+        },
+        {
+          "date": "2026-12-11",
+          "net_hours": 1
+        }
+      ]
+    },
+    {
+      "id": "dev-arjun",
+      "name": "Arjun Bose",
+      "role": "Staff data engineer",
+      "team": "Insights",
+      "skills": [
+        "Reporting",
+        "Data validation",
+        "Data engineering"
+      ],
+      "learning_goals": [
+        "Reliability"
+      ],
+      "experience": [
+        {
+          "source_id": "FIN-087",
+          "text": "Built the financial reporting calculations behind monthly revenue summaries and reconciled discrepancies between displayed totals and spreadsheet downloads."
+        },
+        {
+          "source_id": "DATA-208",
+          "text": "Developed ingestion jobs that validated account balances before publishing monthly reporting datasets."
+        }
+      ],
+      "capacity": [
+        {
+          "date": "2026-12-07",
+          "net_hours": 0
+        },
+        {
+          "date": "2026-12-08",
+          "net_hours": 0
+        },
+        {
+          "date": "2026-12-09",
+          "net_hours": 1
+        },
+        {
+          "date": "2026-12-10",
+          "net_hours": 0
+        },
+        {
+          "date": "2026-12-11",
+          "net_hours": 2
+        }
+      ]
+    },
+    {
+      "id": "dev-rhea",
+      "name": "Rhea Joseph",
+      "role": "Business intelligence engineer",
+      "team": "Analytics",
+      "skills": [
+        "Reporting",
+        "Data validation"
+      ],
+      "learning_goals": [
+        "API engineering"
+      ],
+      "experience": [
+        {
+          "source_id": "BI-219",
+          "text": "Investigated inconsistent numbers in sales visuals and finance extracts by comparing the same reporting period and tracing each calculation."
+        },
+        {
+          "source_id": "BI-224",
+          "text": "Implemented reconciliation checks across ledger summaries and month-end reports for customer statements."
+        }
+      ],
+      "capacity": [
+        {
+          "date": "2026-12-07",
+          "net_hours": 2
+        },
+        {
+          "date": "2026-12-08",
+          "net_hours": 2
+        },
+        {
+          "date": "2026-12-09",
+          "net_hours": 2
+        },
+        {
+          "date": "2026-12-10",
+          "net_hours": 2
+        },
+        {
+          "date": "2026-12-11",
+          "net_hours": 2
+        }
+      ]
+    },
+    {
+      "id": "dev-mira",
+      "name": "Mira Iyer",
+      "role": "Integration engineer",
+      "team": "Business systems",
+      "skills": [
+        "API engineering",
+        "Data validation"
+      ],
+      "learning_goals": [
+        "Reporting"
+      ],
+      "experience": [
+        {
+          "source_id": "INT-067",
+          "text": "Checked why external billing exports disagreed with figures returned by a reconciliation API and validated differences against transaction records."
+        },
+        {
+          "source_id": "INT-082",
+          "text": "Developed retry handling for partner webhooks and supplied test payloads to client integration teams."
+        }
+      ],
+      "capacity": [
+        {
+          "date": "2026-12-07",
+          "net_hours": 2
+        },
+        {
+          "date": "2026-12-08",
+          "net_hours": 2
+        },
+        {
+          "date": "2026-12-09",
+          "net_hours": 2
+        },
+        {
+          "date": "2026-12-10",
+          "net_hours": 2
+        },
+        {
+          "date": "2026-12-11",
+          "net_hours": 2
+        }
+      ],
+      "support": {
+        "mentor_id": "dev-arjun",
+        "review_date": "2026-12-11",
+        "review_hours": 1,
+        "ramp_hours": 2,
+        "confirmed": true
+      }
+    },
+    {
+      "id": "dev-ira",
+      "name": "Ira Dutt",
+      "role": "Data quality analyst",
+      "team": "Quality",
+      "skills": [
+        "Data validation",
+        "SQL"
+      ],
+      "learning_goals": [
+        "Reporting"
+      ],
+      "experience": [
+        {
+          "source_id": "QA-088",
+          "text": "Verified monthly transaction extracts and reproduced a rounding mismatch between sales summaries and exported spreadsheets."
+        }
+      ],
+      "capacity": [
+        {
+          "date": "2026-12-07",
+          "net_hours": 2
+        },
+        {
+          "date": "2026-12-08",
+          "net_hours": 2
+        },
+        {
+          "date": "2026-12-09",
+          "net_hours": 3
+        },
+        {
+          "date": "2026-12-10",
+          "net_hours": 2
+        },
+        {
+          "date": "2026-12-11",
+          "net_hours": 2
+        }
+      ],
+      "support": {
+        "mentor_id": "dev-arjun",
+        "review_date": "2026-12-11",
+        "review_hours": 1,
+        "ramp_hours": 2,
+        "confirmed": false
+      }
+    },
+    {
+      "id": "dev-noor",
+      "name": "Noor Shah",
+      "role": "Reporting analyst",
+      "team": "Insights",
+      "skills": [
+        "Reporting",
+        "Data validation"
+      ],
+      "learning_goals": [
+        "Frontend engineering"
+      ],
+      "experience": [
+        {
+          "source_id": "BI-139",
+          "text": "Diagnosed discrepancies in exported sales reports by reconciling period totals with data shown on the monthly dashboard."
+        }
+      ],
+      "capacity": [
+        {
+          "date": "2026-12-07",
+          "net_hours": 2
+        },
+        {
+          "date": "2026-12-08",
+          "net_hours": 2
+        },
+        {
+          "date": "2026-12-09",
+          "net_hours": null
+        },
+        {
+          "date": "2026-12-10",
+          "net_hours": 2
+        },
+        {
+          "date": "2026-12-11",
+          "net_hours": 2
+        }
+      ]
+    },
+    {
+      "id": "dev-leena",
+      "name": "Leena Kapoor",
+      "role": "Accessibility engineer",
+      "team": "Product experience",
+      "skills": [
+        "Accessibility",
+        "Frontend engineering"
+      ],
+      "learning_goals": [
+        "Mobile development"
+      ],
+      "experience": [
+        {
+          "source_id": "UX-091",
+          "text": "Rebuilt focus management for a checkout dialog so keyboard users could select shipping options, escape the panel and return to the initiating form control."
+        },
+        {
+          "source_id": "UX-094",
+          "text": "Audited screen reader announcements and fixed missing accessible names in form fields."
+        }
+      ],
+      "capacity": [
+        {
+          "date": "2026-12-07",
+          "net_hours": 2
+        },
+        {
+          "date": "2026-12-08",
+          "net_hours": 2
+        },
+        {
+          "date": "2026-12-09",
+          "net_hours": 2
+        },
+        {
+          "date": "2026-12-10",
+          "net_hours": 2
+        },
+        {
+          "date": "2026-12-11",
+          "net_hours": 1
+        }
+      ]
+    },
+    {
+      "id": "dev-owen",
+      "name": "Owen Park",
+      "role": "Frontend engineer",
+      "team": "Storefront",
+      "skills": [
+        "Frontend engineering",
+        "Accessibility"
+      ],
+      "learning_goals": [
+        "Release engineering"
+      ],
+      "experience": [
+        {
+          "source_id": "WEB-185",
+          "text": "Implemented predictable tab navigation and focus restoration for purchase forms and payment selection panels."
+        },
+        {
+          "source_id": "WEB-197",
+          "text": "Created reusable TypeScript input components with accessible validation messages and keyboard interaction tests."
+        }
+      ],
+      "capacity": [
+        {
+          "date": "2026-12-07",
+          "net_hours": 2
+        },
+        {
+          "date": "2026-12-08",
+          "net_hours": 1
+        },
+        {
+          "date": "2026-12-09",
+          "net_hours": 2
+        },
+        {
+          "date": "2026-12-10",
+          "net_hours": 2
+        },
+        {
+          "date": "2026-12-11",
+          "net_hours": 2
+        }
+      ]
+    },
+    {
+      "id": "dev-asha",
+      "name": "Asha Rao",
+      "role": "UI engineer",
+      "team": "Storefront",
+      "skills": [
+        "Frontend engineering"
+      ],
+      "learning_goals": [
+        "Accessibility"
+      ],
+      "experience": [
+        {
+          "source_id": "WEB-163",
+          "text": "Built the interactive checkout form and added tests for opening and dismissing delivery option panels."
+        },
+        {
+          "source_id": "WEB-171",
+          "text": "Worked on tab sequencing in the contact information section of the purchase journey."
+        }
+      ],
+      "capacity": [
+        {
+          "date": "2026-12-07",
+          "net_hours": 2
+        },
+        {
+          "date": "2026-12-08",
+          "net_hours": 2
+        },
+        {
+          "date": "2026-12-09",
+          "net_hours": 3
+        },
+        {
+          "date": "2026-12-10",
+          "net_hours": 2
+        },
+        {
+          "date": "2026-12-11",
+          "net_hours": 1
+        }
+      ],
+      "support": {
+        "mentor_id": "dev-leena",
+        "review_date": "2026-12-10",
+        "review_hours": 1,
+        "ramp_hours": 2,
+        "confirmed": true
+      }
+    },
+    {
+      "id": "dev-jon",
+      "name": "Jon Ellis",
+      "role": "Release engineer",
+      "team": "Platform",
+      "skills": [
+        "Release engineering",
+        "Reliability"
+      ],
+      "learning_goals": [
+        "Data engineering"
+      ],
+      "experience": [
+        {
+          "source_id": "OPS-077",
+          "text": "Added automated deployment rollback when canary health checks failed, restoring the previous healthy build in staging."
+        },
+        {
+          "source_id": "OPS-101",
+          "text": "Recorded release revisions and validated that the delivery pipeline could recover a service after an unsuccessful rollout."
+        }
+      ],
+      "capacity": [
+        {
+          "date": "2026-12-07",
+          "net_hours": 2
+        },
+        {
+          "date": "2026-12-08",
+          "net_hours": 2
+        },
+        {
+          "date": "2026-12-09",
+          "net_hours": 2
+        },
+        {
+          "date": "2026-12-10",
+          "net_hours": 3
+        },
+        {
+          "date": "2026-12-11",
+          "net_hours": 2
+        }
+      ]
+    },
+    {
+      "id": "dev-neha",
+      "name": "Neha Das",
+      "role": "Site reliability engineer",
+      "team": "Platform",
+      "skills": [
+        "Reliability",
+        "Release engineering"
+      ],
+      "learning_goals": [
+        "API engineering"
+      ],
+      "experience": [
+        {
+          "source_id": "SRE-127",
+          "text": "Restored stable service versions automatically after readiness probes detected a faulty rollout."
+        },
+        {
+          "source_id": "SRE-130",
+          "text": "Implemented a staged delivery gate and tracked which release artifact was restored during recovery."
+        }
+      ],
+      "capacity": [
+        {
+          "date": "2026-12-07",
+          "net_hours": 2
+        },
+        {
+          "date": "2026-12-08",
+          "net_hours": 2
+        },
+        {
+          "date": "2026-12-09",
+          "net_hours": 2
+        },
+        {
+          "date": "2026-12-10",
+          "net_hours": 2
+        },
+        {
+          "date": "2026-12-11",
+          "net_hours": 3
+        }
+      ]
+    },
+    {
+      "id": "dev-sam",
+      "name": "Sam Rivera",
+      "role": "Infrastructure engineer",
+      "team": "Developer experience",
+      "skills": [
+        "Reliability"
+      ],
+      "learning_goals": [
+        "Release engineering"
+      ],
+      "experience": [
+        {
+          "source_id": "OPS-042",
+          "text": "Built service health probes and tested recovery to a known-good container version after a failed release."
+        },
+        {
+          "source_id": "OPS-052",
+          "text": "Monitored deployment outcomes and created alerts for failed staging health checks."
+        }
+      ],
+      "capacity": [
+        {
+          "date": "2026-12-07",
+          "net_hours": 2
+        },
+        {
+          "date": "2026-12-08",
+          "net_hours": 2
+        },
+        {
+          "date": "2026-12-09",
+          "net_hours": 2
+        },
+        {
+          "date": "2026-12-10",
+          "net_hours": 2
+        },
+        {
+          "date": "2026-12-11",
+          "net_hours": 3
+        }
+      ],
+      "support": {
+        "mentor_id": "dev-jon",
+        "review_date": "2026-12-11",
+        "review_hours": 1,
+        "ramp_hours": 2,
+        "confirmed": true
+      }
+    },
+    {
+      "id": "dev-kiara",
+      "name": "Kiara Sen",
+      "role": "Android engineer",
+      "team": "Mobile",
+      "skills": [
+        "Mobile development",
+        "API engineering"
+      ],
+      "learning_goals": [
+        "Accessibility"
+      ],
+      "experience": [
+        {
+          "source_id": "MOB-093",
+          "text": "Implemented offline sync of mobile inventory changes with conflict resolution on Android."
+        },
+        {
+          "source_id": "MOB-097",
+          "text": "Optimised Android background scheduling and local persistence for field technicians."
+        }
+      ],
+      "capacity": [
+        {
+          "date": "2026-12-07",
+          "net_hours": 2
+        },
+        {
+          "date": "2026-12-08",
+          "net_hours": 1
+        },
+        {
+          "date": "2026-12-09",
+          "net_hours": 3
+        },
+        {
+          "date": "2026-12-10",
+          "net_hours": 2
+        },
+        {
+          "date": "2026-12-11",
+          "net_hours": 2
+        }
+      ]
+    },
+    {
+      "id": "dev-evan",
+      "name": "Evan Lin",
+      "role": "Data platform engineer",
+      "team": "Data foundations",
+      "skills": [
+        "Data engineering",
+        "API engineering"
+      ],
+      "learning_goals": [
+        "Reliability"
+      ],
+      "experience": [
+        {
+          "source_id": "DWH-031",
+          "text": "Built incremental warehouse ingestion with late event handling and checkpoints for replayable ETL pipelines."
+        },
+        {
+          "source_id": "DWH-034",
+          "text": "Created a schema registry and managed backward-compatible event ingestion contracts."
+        }
+      ],
+      "capacity": [
+        {
+          "date": "2026-12-07",
+          "net_hours": 2
+        },
+        {
+          "date": "2026-12-08",
+          "net_hours": 3
+        },
+        {
+          "date": "2026-12-09",
+          "net_hours": 2
+        },
+        {
+          "date": "2026-12-10",
+          "net_hours": 3
+        },
+        {
+          "date": "2026-12-11",
+          "net_hours": 2
+        }
+      ]
+    }
+  ]
+}

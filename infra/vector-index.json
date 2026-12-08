@@ -1,0 +1,6 @@
+{
+  "fields": [
+    {"type": "vector", "path": "vector", "numDimensions": 384, "similarity": "cosine"},
+    {"type": "filter", "path": "evidence_key"}
+  ]
+}
